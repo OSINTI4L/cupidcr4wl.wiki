@@ -10,7 +10,7 @@ After an HTTP GET response code of 200 is ensured, cupidcr4wl will then utilize 
 
 ## Not_found_text
 
-Inversely, not_found_text are HTML code snippets parsed from invalid account pages (code snippets that are displayed on pages when an invalid username is requested). not_found_text are the third stage of the accuracy process. Before getting to this stage, cupidcr4wl will have completed the analysis of the HTTP GET response and check_text. If an HTTP GET response of 200 + a match of not_found_text, the result will be "No account found". Again, the HTML code snippets can be found in the Page Source code.
+Inversely, not_found_text are HTML code snippets parsed from invalid account pages (code snippets that are displayed on pages when an invalid username or phone number is requested). not_found_text are the third stage of the accuracy process. Before getting to this stage, cupidcr4wl will have completed the analysis of the HTTP GET response and check_text. If an HTTP GET response of 200 + a match of not_found_text, the result will be "No account found". Again, the HTML code snippets can be found in the Page Source code.
 
 ## Both check_text and not_found_text found
 
