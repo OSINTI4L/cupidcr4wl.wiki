@@ -16,4 +16,6 @@ When a username is entered cupidcr4wl will search the following platform types:
 - Camming
 - Escort
 
+Phone number queries will be searched on escort platforms only.
+
 It will then display if an account was found on the corresponding platform and provide a URL to the profile to allow the user to view the information.
